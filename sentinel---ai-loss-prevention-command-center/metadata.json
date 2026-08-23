@@ -1,0 +1,6 @@
+{
+  "name": "SENTINEL - AI Loss Prevention Command Center",
+  "description": "AI-powered merchant risk intelligence platform optimizing total merchant loss through multi-signal verification, ring detection, and decision simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
